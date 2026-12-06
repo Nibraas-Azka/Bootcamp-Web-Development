@@ -10,8 +10,9 @@ versi dasar sampai versi terakhir bisa dilihat dan dibandingkan.
 |---|---|---|---|
 | 1. HTML | `tugas-1-html` | `v1-html` | Halaman profil dengan layout `<table>` (pondasi) |
 | 2. HTML + CSS | `tugas-2-css` | `v2-css` | Layout `div` + CSS Grid, berwarna, gambar, responsive (media queries) |
+| 3. Bootstrap | `tugas-3-bootstrap` | `v3-bootstrap` | Bootstrap 5: navbar, grid responsive, filter proyek, popup modal |
 
-Tahap berikutnya (Bootstrap) ditambahkan di branch baru dan digabung ke `main`.
+`main` selalu berisi tahap terbaru.
 
 ## Cara membaca riwayat
 
@@ -22,3 +23,8 @@ Tahap berikutnya (Bootstrap) ditambahkan di branch baru dan digabung ke `main`.
 ## Cara membuka
 
 Buka `index.html` dengan browser atau Live Server di VS Code.
+Versi Bootstrap memakai CDN, jadi butuh koneksi internet.
+
+## Catatan
+
+Gambar proyek di `images/` adalah contoh dan akan diganti dengan proyek sendiri.
