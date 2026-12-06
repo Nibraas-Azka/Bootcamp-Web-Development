@@ -1,0 +1,23 @@
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Rahasia (jangan pernah di-commit; pakai .env.example sebagai contoh)
+.env
+.env.*
+!.env.example
+
+# PHP / Laravel
+vendor/
+storage/*.key
+.phpunit.result.cache
+
+# Node
+node_modules/
+
+# Log dan file sementara
+*.log
+*.tmp
