@@ -2,99 +2,299 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Biodata Saya</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nibraas Azka | Portofolio</title>
+
+    <!-- bootstrap, icons, font -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
 <body>
 
-    <!-- SECTION 1: MENU -->
-    <header class="navbar">
-        <div class="navbar-inner">
-            <a href="#header" class="brand">Brand</a>
-            <nav class="menu">
-                <a href="#header">Header</a>
-                <a href="#biodata">Biodata</a>
-                <a href="#portofolio">Portofolio</a>
-            </nav>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand brand" href="#home">NIBRAAS<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuUtama">
+                <ul class="navbar-nav ms-lg-auto me-lg-3 text-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                </ul>
+                <div class="text-center pb-2 pb-lg-0">
+                    <button type="button" class="btn btn-orange btn-sm px-3" data-bs-toggle="modal" data-bs-target="#modalKontak">Hubungi Saya</button>
+                </div>
+            </div>
         </div>
-    </header>
+    </nav>
 
-    <main>
-        <!-- SECTION 2: JUDUL DI KIRI + GAMBAR DI KANAN -->
-        <section class="hero" id="header">
-            <div class="hero-inner">
-                <div class="hero-text">
-                    <h1>Selamat Datang di Website Saya</h1>
-                    <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
-                    <a href="#biodata" class="btn">Pelajari Lebih Lanjut</a>
+    <!-- hero: teks kiri, foto kanan -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+                    <p class="sapa">Hi, I am</p>
+                    <p class="nama">Nibraas Azka</p>
+                    <h1 class="judul">IT Support<br>&amp; Jaringan</h1>
+                    <p class="deskripsi">Lulusan Teknik Jaringan Komputer dan Telekomunikasi dari Surakarta, pernah PKL sebagai IT Support di PT KAI dan bekerja sebagai Operational Runner. Sekarang mengikuti bootcamp web development dan terbuka untuk kesempatan kerja.</p>
+
+                    <div class="chips justify-content-center justify-content-lg-start">
+                        <span class="chip">IT Support</span>
+                        <span class="chip">Jaringan Komputer</span>
+                        <span class="chip">Belajar Web Development</span>
+                    </div>
+
+                    <button type="button" class="btn btn-orange btn-lg px-4" data-bs-toggle="modal" data-bs-target="#modalKontak">Hire Me</button>
+                    <a href="#projects" class="btn btn-outline-dark btn-lg px-4">Lihat Proyek</a>
                 </div>
-                <div class="hero-image">
-                    <img src="images/images-profile.jpg" alt="Foto profil Nibraas Azka">
+                <div class="col-lg-5 order-1 order-lg-2 text-center">
+                    <div class="foto-wrap">
+                        <img src="images/images-profile.jpg" alt="Foto profil Nibraas Azka" class="foto-profil">
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- SECTION 3: BIODATA DENGAN 6 BOX (GRID) -->
-        <section class="section" id="biodata">
-            <h2 class="section-title">About Me</h2>
-            <p class="section-subtitle">A brief introduction about myself</p>
+    <!-- about me -->
+    <section class="bagian" id="about">
+        <div class="container">
+            <h2 class="section-title text-center">About Me</h2>
+            <p class="section-sub text-center">Perkenalan singkat tentang saya</p>
 
-            <div class="biodata-grid">
-                <div class="box box-1">
-                    <b>Full Name</b>
-                    <span>Nibraas Azka</span>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-person-fill"></i></span>
+                        <div><h3>Full Name</h3><p>Nibraas Azka</p></div>
+                    </div>
                 </div>
-                <div class="box box-2">
-                    <b>Education</b>
-                    <span>Teknik Jaringan Komputer dan Telekomunikasi</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-mortarboard-fill"></i></span>
+                        <div><h3>Education</h3><p>Teknik Jaringan Komputer dan Telekomunikasi</p></div>
+                    </div>
                 </div>
-                <div class="box box-3">
-                    <b>Pekerjaan</b>
-                    <span>Pekerja Freelance</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-briefcase-fill"></i></span>
+                        <div><h3>Status</h3><p>Mencari kerja dan mengikuti bootcamp web development</p></div>
+                    </div>
                 </div>
-                <div class="box box-4">
-                    <b>Contact</b>
-                    <span>nibraasazka172@gmail.com<br>0887-0667-7254</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-envelope-fill"></i></span>
+                        <div><h3>Contact</h3><p>nibraasazka172@gmail.com<br>0887-0667-7254</p></div>
+                    </div>
                 </div>
-                <div class="box box-5">
-                    <b>Hobi</b>
-                    <span>Membaca, Coding, Desain</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-book-fill"></i></span>
+                        <div><h3>Hobi</h3><p>Membaca, Coding, Desain</p></div>
+                    </div>
                 </div>
-                <div class="box box-6">
-                    <b>Alamat</b>
-                    <span>Surakarta, Indonesia</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="about-item">
+                        <span class="ikon"><i class="bi bi-geo-alt-fill"></i></span>
+                        <div><h3>Alamat</h3><p>Surakarta, Indonesia</p></div>
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- SECTION 4: PORTOFOLIO (GRID) -->
-        <section class="section" id="portofolio">
-            <h2 class="section-title">Portofolio</h2>
+    <!-- experience -->
+    <!-- nanti tambah periode dan tugas yang aku kerjakan -->
+    <section class="bagian bagian-krem" id="experience">
+        <div class="container">
+            <h2 class="section-title text-center">Experience</h2>
+            <p class="section-sub text-center">Pengalaman kerja dan belajar saya</p>
 
-            <div class="portfolio-grid">
-                <article class="card">
-                   <img class="thumb-img" src="images/proyek-1.svg" alt="ilustrasi topologi jaringan komputer">
-                    <h3>Proyek 1</h3>
-                    <p>Deskripsi proyek 1.</p>
-                </article>
-                <article class="card">
-                      <img class="thumb-img" src="images/proyek-2.svg" alt="Ilustrasi editor kode pemrograman web">
-                    <h3>Proyek 2</h3>
-                    <p>Deskripsi proyek 2.</p>
-                </article>
-                <article class="card">
-                    <img class="thumb-img" src="images/proyek-3.svg" alt="Ilustrasi kanvas dan palet warna desain grafis">
-                    <h3>Proyek 3</h3>
-                    <p>Deskripsi proyek 3.</p>
-                </article>
+            <div class="row g-4">
+                <div class="col-12 col-lg-4">
+                    <div class="exp-card">
+                        <span class="exp-label">Magang / PKL</span>
+                        <h3>IT Support</h3>
+                        <p class="tempat">PT KAI</p>
+                        <p>Praktik kerja lapangan di bidang IT Support.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="exp-card">
+                        <span class="exp-label">Pekerjaan</span>
+                        <h3>Operational Runner</h3>
+                        <p class="tempat">Staf operasional</p>
+                        <p>Mendukung kegiatan operasional harian.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="exp-card">
+                        <span class="exp-label">Sedang berjalan</span>
+                        <h3>Bootcamp Web Development</h3>
+                        <p class="tempat">Menambah skill</p>
+                        <p>Materi yang dipelajari:</p>
+                        <div class="exp-tags">
+                            <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+                            <span>MySQL</span><span>PHP</span><span>Laravel</span><span>Git</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
+    <!-- projects -->
+    <!-- gambar dan deskripsi masih contoh, ganti dengan proyek sendiri -->
+    <section class="bagian" id="projects">
+        <div class="container">
+            <h2 class="section-title text-center">My Projects</h2>
+            <p class="section-sub text-center">Pilih kategori untuk menyaring proyek</p>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                <button type="button" class="btn btn-sm btn-filter active" data-filter="semua">All</button>
+                <button type="button" class="btn btn-sm btn-filter" data-filter="jaringan">Jaringan Komputer</button>
+                <button type="button" class="btn btn-sm btn-filter" data-filter="web">Web Development</button>
+                <button type="button" class="btn btn-sm btn-filter" data-filter="desain">Graphic Design</button>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4 item-proyek" data-kategori="jaringan">
+                    <div class="card proyek-card h-100">
+                        <img src="images/proyek-1.svg" class="card-img-top" alt="Topologi jaringan komputer">
+                        <div class="card-body d-flex flex-column">
+                            <small class="kategori">Jaringan Komputer</small>
+                            <h3 class="h6 fw-bold">Proyek 1</h3>
+                            <p class="text-secondary small">Topologi jaringan: satu switch menghubungkan tiga komputer ke internet.</p>
+                            <button type="button" class="btn btn-orange btn-sm mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Proyek 1" data-kategori="Jaringan Komputer" data-gambar="images/proyek-1.svg"
+                                    data-deskripsi="Topologi jaringan: satu switch menghubungkan tiga komputer ke internet.">Lihat Detail</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 item-proyek" data-kategori="web">
+                    <div class="card proyek-card h-100">
+                        <img src="images/proyek-2.svg" class="card-img-top" alt="Editor kode web">
+                        <div class="card-body d-flex flex-column">
+                            <small class="kategori">Web Development</small>
+                            <h3 class="h6 fw-bold">Proyek 2</h3>
+                            <p class="text-secondary small">Menulis HTML, CSS, dan JavaScript di editor kode.</p>
+                            <button type="button" class="btn btn-orange btn-sm mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Proyek 2" data-kategori="Web Development" data-gambar="images/proyek-2.svg"
+                                    data-deskripsi="Menulis HTML, CSS, dan JavaScript di editor kode.">Lihat Detail</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 item-proyek" data-kategori="desain">
+                    <div class="card proyek-card h-100">
+                        <img src="images/proyek-3.svg" class="card-img-top" alt="Kanvas desain grafis">
+                        <div class="card-body d-flex flex-column">
+                            <small class="kategori">Graphic Design</small>
+                            <h3 class="h6 fw-bold">Proyek 3</h3>
+                            <p class="text-secondary small">Kanvas desain dengan bentuk dan palet warna.</p>
+                            <button type="button" class="btn btn-orange btn-sm mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Proyek 3" data-kategori="Graphic Design" data-gambar="images/proyek-3.svg"
+                                    data-deskripsi="Kanvas desain dengan bentuk dan palet warna.">Lihat Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
     <footer class="footer">
-        <p>&copy; 2026 - Website Profile Biodata</p>
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 py-3">
+            <p class="mb-0">&copy; 2026 Nibraas Azka</p>
+            <a href="#home" class="ke-atas">Kembali ke atas</a>
+        </div>
     </footer>
 
+    <!-- modal detail proyek -->
+    <div class="modal fade" id="modalProyek" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <small class="kategori" id="kategoriProyek"></small>
+                        <h2 class="modal-title h5" id="judulProyek"></h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img alt="" class="img-fluid rounded mb-3" id="gambarProyek">
+                    <p class="mb-0" id="deskripsiProyek"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- modal kontak -->
+    <div class="modal fade" id="modalKontak" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5">Hubungi Saya</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Silakan hubungi saya lewat:</p>
+                    <a href="mailto:nibraasazka172@gmail.com" class="kontak-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <span><small>Email</small>nibraasazka172@gmail.com</span>
+                    </a>
+                    <a href="tel:088706677254" class="kontak-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span><small>Telepon</small>0887-0667-7254</span>
+                    </a>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // isi modal sesuai tombol yang diklik
+        var modalProyek = document.getElementById('modalProyek');
+        modalProyek.addEventListener('show.bs.modal', function (e) {
+            var tombol = e.relatedTarget;
+            document.getElementById('judulProyek').textContent = tombol.getAttribute('data-judul');
+            document.getElementById('kategoriProyek').textContent = tombol.getAttribute('data-kategori');
+            document.getElementById('deskripsiProyek').textContent = tombol.getAttribute('data-deskripsi');
+            document.getElementById('gambarProyek').src = tombol.getAttribute('data-gambar');
+        });
+
+        // filter proyek
+        var tombolFilter = document.querySelectorAll('.btn-filter');
+        tombolFilter.forEach(function (tombol) {
+            tombol.addEventListener('click', function () {
+                tombolFilter.forEach(function (b) { b.classList.remove('active'); });
+                tombol.classList.add('active');
+
+                var pilihan = tombol.getAttribute('data-filter');
+                document.querySelectorAll('.item-proyek').forEach(function (item) {
+                    if (pilihan === 'semua' || item.getAttribute('data-kategori') === pilihan) {
+                        item.classList.remove('d-none');
+                    } else {
+                        item.classList.add('d-none');
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>
