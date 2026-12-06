@@ -1,109 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile Biodata Saya</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- SECTION 1: MENU -->
-    <table border="1" width="100%">
-        <tr>
-            <td><b>Brand</b></td>
-            <td align="right">
-                <a href="#header">Header</a> |
-                <a href="#biodata">Biodata</a> |
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a href="#header" class="brand">Brand</a>
+            <nav class="menu">
+                <a href="#header">Header</a>
+                <a href="#biodata">Biodata</a>
                 <a href="#portofolio">Portofolio</a>
-            </td>
-        </tr>
-    </table>
+            </nav>
+        </div>
+    </header>
 
-    <br>
+    <main>
+        <!-- SECTION 2: JUDUL DI KIRI + GAMBAR DI KANAN -->
+        <section class="hero" id="header">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <h1>Selamat Datang di Website Saya</h1>
+                    <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+                    <a href="#biodata" class="btn">Pelajari Lebih Lanjut</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/images-profile.jpg" alt="Foto profil Nibraas Azka">
+                </div>
+            </div>
+        </section>
 
-    <!-- SECTION 2: JUDUL DI KIRI + GAMBAR DI KANAN -->
-    <table border="1" width="100%" id="header">
-        <tr>
-            <td width="50%" valign="top">
-                <h1>Selamat Datang di Website Saya</h1>
-                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
-                <button><p><a href="#biodata">Pelajari Lebih Lanjut</a></p></button>
-            </td>
-            <td width="50%" align="center" valign="middle">
-                <img src="https://via.placeholder.com/600x400" alt="Gambar Header" width="600" height="400">
-                <br>
-                600 x 400
-            </td>
-        </tr>
-    </table>
+        <!-- SECTION 3: BIODATA DENGAN 6 BOX (GRID) -->
+        <section class="section" id="biodata">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">A brief introduction about myself</p>
 
-    <br>
+            <div class="biodata-grid">
+                <div class="box box-1">
+                    <b>Full Name</b>
+                    <span>Nibraas Azka</span>
+                </div>
+                <div class="box box-2">
+                    <b>Education</b>
+                    <span>Teknik Jaringan Komputer dan Telekomunikasi</span>
+                </div>
+                <div class="box box-3">
+                    <b>Pekerjaan</b>
+                    <span>Pekerja Freelance</span>
+                </div>
+                <div class="box box-4">
+                    <b>Contact</b>
+                    <span>nibraasazka172@gmail.com<br>0887-0667-7254</span>
+                </div>
+                <div class="box box-5">
+                    <b>Hobi</b>
+                    <span>Membaca, Coding, Desain</span>
+                </div>
+                <div class="box box-6">
+                    <b>Alamat</b>
+                    <span>Surakarta, Indonesia</span>
+                </div>
+            </div>
+        </section>
 
-    <!-- SECTION 3: BIODATA DENGAN 6 BOX (MENGGUNAKAN TABLE) -->
-    <h2 align="center" id="biodata">About Me</h2>
-    <p align="center">A brief introduction about myself</p>
+        <!-- SECTION 4: PORTOFOLIO (GRID) -->
+        <section class="section" id="portofolio">
+            <h2 class="section-title">Portofolio</h2>
 
-    <table border="1" width="100%" cellpadding="15">
-        <tr>
-            <td align="center" width="33%">
-                <b>Full Name</b><br>
-                Nibraas Azka
-            </td>
-            <td align="center" width="33%">
-                <b>Education</b><br>
-                Teknik Jaringan Komputer dan Telekomunikasi
-            </td>
-            <td align="center" width="33%">
-                <b>Pekerjaan</b><br>
-                Pekerja Freelance
-            </td>
-        </tr>
-        <tr>
-            <td align="center">
-                <b>Contact</b><br>
-                nibraasazka172@gmail.com<br>
-                0887-0667-7254
-            </td>
-            <td align="center">
-                <b>Hobi</b><br>
-                Membaca, Coding, Desain
-            </td>
-            <td align="center">
-                <b>Alamat</b><br>
-                Surakarta, Indonesia
-            </td>
-        </tr>
-    </table>
+            <div class="portfolio-grid">
+                <article class="card">
+                   <img class="thumb-img" src="images/proyek-1.svg" alt="ilustrasi topologi jaringan komputer">
+                    <h3>Proyek 1</h3>
+                    <p>Deskripsi proyek 1.</p>
+                </article>
+                <article class="card">
+                      <img class="thumb-img" src="images/proyek-2.svg" alt="Ilustrasi editor kode pemrograman web">
+                    <h3>Proyek 2</h3>
+                    <p>Deskripsi proyek 2.</p>
+                </article>
+                <article class="card">
+                    <img class="thumb-img" src="images/proyek-3.svg" alt="Ilustrasi kanvas dan palet warna desain grafis">
+                    <h3>Proyek 3</h3>
+                    <p>Deskripsi proyek 3.</p>
+                </article>
+            </div>
+        </section>
+    </main>
 
-    <br>
-
-    <!-- SECTION 4: PORTOFOLIO -->
-    <h2 align="center" id="portofolio">Portofolio</h2>
-
-    <table border="1" width="100%" cellpadding="10">
-        <tr>
-            <td align="center" width="33%" valign="top">
-                <img src="https://via.placeholder.com/350x200" alt="Proyek 1" width="350" height="200">
-                <br>
-                <b>Proyek 1</b><br>
-                
-            </td>
-            <td align="center" width="33%" valign="top">
-                <img src="https://via.placeholder.com/350x200" alt="Proyek 2" width="350" height="200">
-                <br>
-                <b>Proyek 2</b><br>
-                
-            </td>
-            <td align="center" width="33%" valign="top">
-                <img src="https://via.placeholder.com/350x200" alt="Proyek 3" width="350" height="200">
-                <br>
-                <b>Proyek 3</b><br>
-                 
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <p align="center"><i>© 2026 - Website Profile Biodata</i></p>
+    <footer class="footer">
+        <p>&copy; 2026 - Website Profile Biodata</p>
+    </footer>
 
 </body>
 </html>

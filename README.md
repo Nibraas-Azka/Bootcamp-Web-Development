@@ -9,8 +9,9 @@ versi dasar sampai versi terakhir bisa dilihat dan dibandingkan.
 | Tahap | Branch | Tag | Isi |
 |---|---|---|---|
 | 1. HTML | `tugas-1-html` | `v1-html` | Halaman profil dengan layout `<table>` (pondasi) |
+| 2. HTML + CSS | `tugas-2-css` | `v2-css` | Layout `div` + CSS Grid, berwarna, gambar, responsive (media queries) |
 
-Tahap berikutnya (CSS grid, lalu Bootstrap) ditambahkan di branch baru dan digabung ke `main`.
+Tahap berikutnya (Bootstrap) ditambahkan di branch baru dan digabung ke `main`.
 
 ## Cara membaca riwayat
 
