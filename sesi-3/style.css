@@ -1,190 +1,116 @@
-/* warna */
-:root {
-    --oranye: #ff6a00;
-    --oranye-tua: #d94f00;
-    --oranye-muda: #fff1e6;
-    --hitam: #14151a;
-    --abu: #5b6068;
+/* ===== 1. DASAR (berlaku untuk seluruh halaman) ===== */
+* {
+    box-sizing: border-box;   /* padding dan border tidak melebarkan elemen */
+    margin: 0;
+    padding: 0;
 }
-
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-
 body {
-    font-family: "Poppins", Arial, sans-serif;
-    color: var(--hitam);
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #222;
+    line-height: 1.6;
 }
+img { max-width: 100%; display: block; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }  /* judul tidak tertutup menu saat link diklik */
 
-.text-orange { color: var(--oranye); }
-
-/* navbar */
-.brand { font-weight: 800; letter-spacing: 1px; }
-.brand span { color: var(--oranye); }
-.navbar .nav-link { color: #444; font-weight: 500; }
-.navbar .nav-link:hover { color: var(--oranye); }
-
-/* tombol */
-.btn-orange {
-    background: var(--oranye);
-    border: 0;
-    color: #fff;
-    font-weight: 600;
-    border-radius: 8px;
+/* ===== 2. MENU (warna menu; susunan diurus navbar Bootstrap) ===== */
+.menu {
+    padding: 10px 0;
+    background: #0b3d91;   /* tata letak (flex) sekarang diurus class navbar Bootstrap */
+    color: white;
 }
-.btn-orange:hover { background: var(--oranye-tua); color: #fff; }
-.btn-outline-dark { border-radius: 8px; font-weight: 600; }
+.brand { font-size: 22px; }
+.menu .nav-link { color: white; font-weight: bold; }
+.menu .nav-link:hover { color: #ffd23f; }
 
-/* hero */
-.hero { padding: 4.5rem 0 4rem; }
-.sapa { margin: 0; font-weight: 600; }
-.nama { color: var(--oranye); font-weight: 700; font-size: 1.25rem; margin-bottom: .25rem; }
-.judul { font-weight: 800; font-size: 4rem; line-height: 1.05; }
-.deskripsi { color: var(--abu); max-width: 500px; margin: 1.25rem 0; }
-
-.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
-.chip {
-    background: var(--oranye-muda);
-    color: var(--oranye-tua);
-    font-weight: 600;
-    font-size: .85rem;
-    padding: .35rem .8rem;
-    border-radius: 999px;
+/* ===== 3. HEADER (warna latar, tombol, foto) ===== */
+.header {
+    padding: 50px 0;   /* dua kolom sekarang diurus row/col Bootstrap */
+    background: linear-gradient(135deg, #e0f0ff, #fff1f6, #fff8de);
 }
-
-/* foto bulat, object-position supaya wajah tidak terpotong */
-.foto-wrap {
+.header h1 { font-size: 36px; color: #0b3d91; margin-bottom: 14px; }
+.header p { margin-bottom: 22px; }
+.tombol {
     display: inline-block;
-    padding: 10px;
-    background: #fff;
-    border-radius: 50%;
-    box-shadow: 18px 18px 0 var(--oranye);
-}
-.foto-profil {
-    width: 320px;
-    height: 320px;
-    max-width: 100%;
-    object-fit: cover;
-    object-position: center 3%;
-    border-radius: 50%;
-    display: block;
-}
-
-/* section */
-.bagian { padding: 4.5rem 0; }
-.bagian-krem { background: #fffaf5; }
-.section-title { font-weight: 800; }
-.section-sub { color: var(--abu); margin-bottom: 2.5rem; }
-
-/* about me */
-.about-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 1.25rem;
-    border: 1px solid #eee;
-    border-radius: 14px;
-    height: 100%;
-}
-.about-item:hover { border-color: var(--oranye); }
-.ikon {
-    flex: 0 0 48px;
-    height: 48px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--oranye-muda);
-    border-radius: 12px;
-}
-.ikon i { color: var(--oranye); font-size: 1.4rem; }
-.about-item h3 { font-size: 1rem; font-weight: 700; margin-bottom: .15rem; }
-.about-item p { margin: 0; color: var(--abu); font-size: .9rem; overflow-wrap: anywhere; }
-
-/* experience */
-.exp-card {
-    background: #fff;
-    border: 1px solid #f1e4d8;
-    border-radius: 14px;
-    padding: 1.5rem;
-    height: 100%;
-}
-.exp-label {
-    display: inline-block;
-    background: var(--oranye-muda);
-    color: var(--oranye-tua);
-    font-weight: 600;
-    font-size: .8rem;
-    padding: .25rem .75rem;
-    border-radius: 999px;
-    margin-bottom: .75rem;
-}
-.exp-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: .15rem; }
-.exp-card p { color: var(--abu); font-size: .9rem; margin-bottom: .5rem; }
-.exp-card .tempat { color: var(--oranye-tua); font-weight: 600; }
-.exp-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
-.exp-tags span {
-    border: 1px solid #eadbcc;
-    border-radius: 6px;
-    padding: .15rem .55rem;
-    font-size: .8rem;
-    color: #444;
-}
-
-/* filter dan kartu proyek */
-.btn-filter {
-    border: 1px solid #e3d9d0;
-    background: #fff;
-    color: #444;
-    border-radius: 999px;
-    padding: .25rem 1rem;
-}
-.btn-filter:hover { border-color: var(--oranye); color: var(--oranye-tua); }
-.btn-filter.active { background: var(--oranye); border-color: var(--oranye); color: #fff; }
-
-.proyek-card { border: 1px solid #f1e4d8; border-radius: 14px; overflow: hidden; }
-.proyek-card:hover { box-shadow: 0 10px 20px rgba(255, 106, 0, .15); }
-.proyek-card .card-img-top { height: 190px; object-fit: cover; }
-.kategori { color: var(--oranye-tua); font-weight: 600; }
-
-/* kontak di modal: kotak besar supaya mudah ditekan di hp */
-.kontak-item {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: .9rem 1rem;
-    border: 1px solid #eee;
-    border-radius: 12px;
-    color: var(--hitam);
+    padding: 12px 26px;
+    background: #ff6b35;
+    color: white;
     text-decoration: none;
-    margin-bottom: .75rem;
+    font-weight: bold;
+    border-radius: 30px;
 }
-.kontak-item:last-child { margin-bottom: 0; }
-.kontak-item:hover { border-color: var(--oranye); color: var(--hitam); }
-.kontak-item i { color: var(--oranye); font-size: 1.5rem; }
-.kontak-item span { min-width: 0; overflow-wrap: anywhere; font-size: .95rem; }
-.kontak-item small { display: block; color: var(--abu); }
-
-/* footer */
-.footer { background: var(--hitam); color: #fff; }
-.ke-atas { color: #fff; text-decoration: none; font-size: .9rem; }
-.ke-atas:hover { color: var(--oranye); }
-
-/* tablet */
-@media (max-width: 991px) {
-    .judul { font-size: 3rem; }
-    .deskripsi { margin-left: auto; margin-right: auto; }
-    .hero { padding: 2.5rem 0 3rem; }
+.tombol:hover { background: #e55a25; }
+.header-gambar img {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 4 / 5;      /* bentuk foto: tinggi 5 banding lebar 4 */
+    object-fit: cover;        /* foto dipotong rapi, tidak gepeng */
+    object-position: center 12%;   /* fokus ke wajah */
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
 }
 
-/* hp kecil */
-@media (max-width: 360px) {
-    .kontak-item { padding: .8rem; gap: 10px; }
-    .kontak-item span { font-size: .82rem; }
+/* ===== 4. JUDUL BAGIAN ===== */
+.judul { text-align: center; margin-top: 45px; color: #0066d6; font-size: 30px; }
+.subjudul { text-align: center; color: #666; margin-bottom: 20px; }
+
+/* ===== 5. BIODATA (6 box warna-warni; kolomnya diurus Bootstrap) ===== */
+.box {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
+    overflow-wrap: anywhere;
+}
+.box b { display: block; font-size: 18px; margin-bottom: 4px; }
+.box1 { border-top: 6px solid #0066d6; }  .box1 b { color: #0066d6; }
+.box2 { border-top: 6px solid #e63946; }  .box2 b { color: #e63946; }
+.box3 { border-top: 6px solid #2a9d8f; }  .box3 b { color: #2a9d8f; }
+.box4 { border-top: 6px solid #f77f00; }  .box4 b { color: #f77f00; }
+.box5 { border-top: 6px solid #8e44ad; }  .box5 b { color: #8e44ad; }
+.box6 { border-top: 6px solid #d6336c; }  .box6 b { color: #d6336c; }
+
+/* ===== 6. PORTOFOLIO (kartu; kolomnya diurus Bootstrap) ===== */
+.kartu {
+    background: white;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;         /* gambar ikut melengkung di sudut kartu */
+    padding-bottom: 16px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
+}
+.kartu img { width: 100%; height: auto; margin-bottom: 12px; }  /* tinggi mengikuti gambar, tidak terpotong */
+.kartu h3 { color: #0b3d91; }
+.kartu p { color: #666; }
+.kartu { padding-left: 12px; padding-right: 12px; }
+.kartu img { margin-left: -12px; margin-right: -12px; width: calc(100% + 24px); max-width: none; }
+.kartu:hover { transform: translateY(-5px); }   /* kartu naik sedikit saat disorot */
+
+/* ===== 7. FOOTER ===== */
+.footer {
+    margin-top: 50px;
+    padding: 18px;
+    text-align: center;
+    background: #0b3d91;
+    color: white;
 }
 
-/* hp */
-@media (max-width: 575px) {
-    .judul { font-size: 2.4rem; }
-    .foto-profil { width: 230px; height: 230px; }
-    .foto-wrap { box-shadow: 12px 12px 0 var(--oranye); }
-    .hero .btn-lg { width: 100%; margin-bottom: .5rem; }
-    .bagian { padding: 3rem 0; }
+/* ===== 8. RESPONSIVE =====
+   Media query untuk kolom sudah dihapus: sekarang diurus class col-md-* dan col-lg-* Bootstrap.
+   Yang tersisa hanya yang tidak diurus Bootstrap. */
+@media (max-width: 600px) {
+    .header h1 { font-size: 26px; }
 }
+
+/* Judul tetap tebal seperti di tugas 2 (Bootstrap membuatnya lebih tipis) */
+h1, h2, h3 { font-weight: bold; }
+
+/* ===== Tambahan untuk komponen Bootstrap ===== */
+.menu .nav-link.active { color: #ffd23f; }          /* scrollspy: menu yang sedang aktif */
+.card { transition: transform .3s, box-shadow .3s; }
+.card:hover { transform: translateY(-5px); }
+.kartu-bs .card-title { color: #0b3d91; }
+#kontak { scroll-margin-top: 70px; }
