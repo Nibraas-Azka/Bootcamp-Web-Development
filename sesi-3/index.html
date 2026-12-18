@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile Biodata Saya</title>
+    <script>try { var tema = localStorage.getItem('tema'); if (tema) document.documentElement.setAttribute('data-bs-theme', tema); } catch (e) {}</script>
     <!-- BARU di tugas 3: Bootstrap dipasang LEBIH DULU, lalu style.css milikku
          supaya aturan CSS-ku bisa menimpa Bootstrap bila perlu -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -14,7 +15,8 @@
 <body data-bs-spy="scroll" data-bs-target="#menuUtama" data-bs-root-margin="0px 0px -75% 0px" tabindex="0">
 
     <!-- SECTION 1: MENU (navbar Bootstrap; jadi tombol hamburger di layar kecil) -->
-    <nav class="navbar navbar-expand-md menu sticky-top" data-bs-theme="dark">
+    <header class="sticky-top">
+    <nav class="navbar navbar-expand-md menu" data-bs-theme="dark">
         <div class="container">
             <a class="navbar-brand brand" href="#header">Brand</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -27,14 +29,22 @@
                     <li class="nav-item"><a class="nav-link" href="#header">Header</a></li>
                     <li class="nav-item"><a class="nav-link" href="#biodata">Biodata</a></li>
                     <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
                     <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                    <li class="nav-item d-flex align-items-center gap-2 ms-md-2 mt-2 mt-md-0">
+                        <button type="button" id="btnBahasa" class="btn btn-sm btn-outline-light" aria-label="Ganti bahasa">EN</button>
+                        <button type="button" id="btnTema" class="btn btn-sm btn-outline-light" aria-label="Ganti mode gelap atau terang"><i class="bi bi-moon-stars-fill"></i></button>
+                    </li>
                 </ul>
             </div>
         </div>
     </nav>
+    </header>
+
+    <main>
 
     <!-- SECTION 2: JUDUL DI KIRI + FOTO DI KANAN (grid Bootstrap: row + col) -->
-    <div class="header" id="header">
+    <section class="header" id="header">
         <div class="container">
             <div class="row align-items-center g-4">
                 <!-- di HP: foto di atas (order-1), teks di bawah (order-2); di layar md ke atas: teks kiri, foto kanan -->
@@ -49,10 +59,11 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- SECTION 3: BIODATA DENGAN 6 BOX
          col-12 = 1 kolom di HP, col-md-6 = 2 kolom di tablet, col-lg-4 = 3 kolom di laptop -->
+    <section>
     <h2 class="judul" id="biodata">About Me</h2>
     <p class="subjudul">A brief introduction about myself</p>
 
@@ -97,8 +108,10 @@
             </div>
         </div>
     </div>
+    </section>
 
     <!-- SECTION 4: PORTOFOLIO (3 kategori; tombol "Lihat Detail" membuka popup / modal Bootstrap) -->
+    <section>
     <h2 class="judul" id="portofolio">Portofolio</h2>
 
     <div class="container">
@@ -147,8 +160,100 @@
             </div>
         </div>
     </div>
+    </section>
+
+    <!-- GALERI: carousel Bootstrap (komponen opsional dari mentor) -->
+    <section>
+    <h2 class="judul">Galeri Proyek</h2>
+    <p class="subjudul">Geser untuk melihat bidang yang aku pelajari</p>
+    <div class="container">
+        <div id="galeri" class="carousel slide mx-auto shadow-sm rounded overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-indicators"><button type="button" data-bs-target="#galeri" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button><button type="button" data-bs-target="#galeri" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#galeri" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+            <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/proyek-1.svg" class="d-block w-100" alt="Ilustrasi Jaringan Komputer">
+                        <div class="carousel-caption"><h3 class="h5 mb-0">Jaringan Komputer</h3></div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/proyek-2.svg" class="d-block w-100" alt="Ilustrasi Pemrograman Web">
+                        <div class="carousel-caption"><h3 class="h5 mb-0">Pemrograman Web</h3></div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/proyek-3.svg" class="d-block w-100" alt="Ilustrasi Desain Grafis">
+                        <div class="carousel-caption"><h3 class="h5 mb-0">Desain Grafis</h3></div>
+                    </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#galeri" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Sebelumnya</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#galeri" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Berikutnya</span>
+            </button>
+        </div>
+    </div>
+    </section>
+
+    <!-- TOOLS: saran mentor, tanpa bar level (angka level sering tidak sesuai kenyataan) -->
+    <section>
+    <h2 class="judul" id="tools">Tools yang Dipelajari</h2>
+    <p class="subjudul">Materi bootcamp yang sedang aku pelajari</p>
+
+    <div class="container">
+        <div class="row row-cols-2 row-cols-md-4 g-3">
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-filetype-html fs-1 text-primary"></i>
+                    <span class="fw-bold">HTML</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-filetype-css fs-1 text-primary"></i>
+                    <span class="fw-bold">CSS</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-bootstrap-fill fs-1 text-primary"></i>
+                    <span class="fw-bold">Bootstrap</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-filetype-js fs-1 text-primary"></i>
+                    <span class="fw-bold">JavaScript</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-git fs-1 text-primary"></i>
+                    <span class="fw-bold">Git</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-filetype-php fs-1 text-primary"></i>
+                    <span class="fw-bold">PHP</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-database fs-1 text-primary"></i>
+                    <span class="fw-bold">MySQL</span>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm text-center py-3">
+                    <i class="bi bi-box fs-1 text-primary"></i>
+                    <span class="fw-bold">Laravel</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
 
     <!-- SECTION BARU: KONTAK (list group + formulir dengan validasi Bootstrap) -->
+    <section>
     <h2 class="judul" id="kontak">Hubungi Saya</h2>
     <p class="subjudul">Terbuka untuk kesempatan kerja dan kolaborasi</p>
 
@@ -210,8 +315,10 @@
             </div>
         </div>
     </div>
+    </section>
+    </main>
 
-    <p class="footer">&copy; 2026 - Website Profile Biodata</p>
+    <footer class="footer">&copy; 2026 - Website Profile Biodata</footer>
 
     <!-- TOAST: notifikasi kecil di pojok kanan bawah -->
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
@@ -249,8 +356,8 @@
         var modalProyek = document.getElementById('modalProyek');
         modalProyek.addEventListener('show.bs.modal', function (e) {
             var tombol = e.relatedTarget;
-            document.getElementById('judulProyek').textContent = tombol.getAttribute('data-judul');
-            document.getElementById('deskripsiProyek').textContent = tombol.getAttribute('data-deskripsi');
+            document.getElementById('judulProyek').textContent = tr(tombol.getAttribute('data-judul'));
+            document.getElementById('deskripsiProyek').textContent = tr(tombol.getAttribute('data-deskripsi'));
             document.getElementById('gambarProyek').src = tombol.getAttribute('data-gambar');
         });
 
@@ -262,13 +369,110 @@
                 form.classList.add('was-validated');
                 return;
             }
-            var teks = 'Halo Nibraas, saya ' + form.nama.value.trim() +
+            var teks = (bahasa === 'en' ? 'Hello Nibraas, I am ' : 'Halo Nibraas, saya ') + form.nama.value.trim() +
                        ' (' + form.email.value.trim() + '). ' + form.pesan.value.trim();
             window.open('https://wa.me/6288706677254?text=' + encodeURIComponent(teks), '_blank', 'noopener');
             bootstrap.Toast.getOrCreateInstance(document.getElementById('toastKirim')).show();
             form.reset();
             form.classList.remove('was-validated');
         });
+
+        // ===== OPSIONAL dari mentor: mode gelap, dua bahasa, animasi muncul =====
+        function simpan(kunci, nilai) { try { localStorage.setItem(kunci, nilai); } catch (e) {} }
+        function baca(kunci) { try { return localStorage.getItem(kunci); } catch (e) { return null; } }
+
+        // MODE GELAP: Bootstrap 5.3 cukup membaca atribut data-bs-theme di <html>
+        var btnTema = document.getElementById('btnTema');
+        function setTema(t) {
+            document.documentElement.setAttribute('data-bs-theme', t);
+            btnTema.innerHTML = t === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+            simpan('tema', t);
+        }
+        btnTema.addEventListener('click', function () {
+            setTema(document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+        });
+        if (document.documentElement.getAttribute('data-bs-theme') === 'dark') setTema('dark');
+
+        // DUA BAHASA: kamus Indonesia -> Inggris; teks asli disimpan supaya bisa dikembalikan
+        var kamus = {
+        "Header": "Home",
+        "Biodata": "About",
+        "Portofolio": "Portfolio",
+        "Kontak": "Contact",
+        "Selamat Datang di Website Saya": "Welcome to My Website",
+        "Saya Nibraas Azka, lulusan Teknik Jaringan Komputer dan Telekomunikasi yang sedang belajar web development dan terbuka untuk kesempatan kerja.": "I am Nibraas Azka, a Computer Network and Telecommunication Engineering graduate who is learning web development and is open to job opportunities.",
+        "Pelajari Lebih Lanjut": "Learn More",
+        "Hubungi Saya": "Contact Me",
+        "Teknik Jaringan Komputer dan Telekomunikasi": "Computer Network and Telecommunication Engineering",
+        "Pekerjaan": "Occupation",
+        "Hobi": "Hobbies",
+        "Membaca, Coding, Desain": "Reading, Coding, Design",
+        "Alamat": "Address",
+        "Jaringan Komputer": "Computer Networking",
+        "Pemrograman Web": "Web Programming",
+        "Desain Grafis": "Graphic Design",
+        "Kategori": "Category",
+        "Topologi jaringan": "Network topology",
+        "Konfigurasi router dan switch": "Router and switch configuration",
+        "Troubleshooting jaringan": "Network troubleshooting",
+        "HTML dan CSS": "HTML and CSS",
+        "Bootstrap dan JavaScript": "Bootstrap and JavaScript",
+        "Poster dan banner": "Posters and banners",
+        "Logo dan identitas": "Logos and branding",
+        "Editing foto": "Photo editing",
+        "Lihat Detail": "View Details",
+        "Bidang yang dipelajari: Topologi jaringan, Konfigurasi router dan switch, Troubleshooting jaringan. Proyek akan ditambahkan di sini.": "Fields I am learning: network topology, router and switch configuration, network troubleshooting. Projects will be added here.",
+        "Bidang yang dipelajari: HTML dan CSS, Bootstrap dan JavaScript, PHP, Laravel, MySQL. Proyek akan ditambahkan di sini.": "Fields I am learning: HTML and CSS, Bootstrap and JavaScript, PHP, Laravel, MySQL. Projects will be added here.",
+        "Bidang yang dipelajari: Poster dan banner, Logo dan identitas, Editing foto. Proyek akan ditambahkan di sini.": "Fields I am learning: posters and banners, logos and branding, photo editing. Projects will be added here.",
+        "Tutup": "Close",
+        "Galeri Proyek": "Project Gallery",
+        "Geser untuk melihat bidang yang aku pelajari": "Slide to see the fields I am learning",
+        "Sebelumnya": "Previous",
+        "Berikutnya": "Next",
+        "Tools yang Dipelajari": "Tools I Am Learning",
+        "Materi bootcamp yang sedang aku pelajari": "Bootcamp topics I am currently learning",
+        "Terbuka untuk kesempatan kerja dan kolaborasi": "Open to job opportunities and collaboration",
+        "Hubungi Langsung": "Contact Directly",
+        "Profil Online": "Online Profiles",
+        "Nama": "Name",
+        "Pesan": "Message",
+        "Isi nama minimal 3 huruf.": "Enter a name of at least 3 letters.",
+        "Isi email yang valid, contoh: nama@gmail.com": "Enter a valid email, e.g. name@gmail.com",
+        "Tulis pesan minimal 10 huruf.": "Write a message of at least 10 characters.",
+        "Kirim lewat WhatsApp": "Send via WhatsApp",
+        "Membuka WhatsApp untuk mengirim pesanmu...": "Opening WhatsApp to send your message...",
+        "© 2026 - Website Profile Biodata": "© 2026 - Profile Biodata Website"
+};
+        var asli = new WeakMap();
+        var bahasa = 'id';
+        function tr(teks) { return bahasa === 'en' && kamus[teks] ? kamus[teks] : teks; }
+        function setBahasa(b) {
+            bahasa = b;
+            var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n;
+            while ((n = w.nextNode())) {
+                var t = n.nodeValue.trim();
+                if (b === 'en' && kamus[t]) { asli.set(n, n.nodeValue); n.nodeValue = n.nodeValue.replace(t, kamus[t]); }
+                else if (b === 'id' && asli.has(n)) { n.nodeValue = asli.get(n); asli.delete(n); }
+            }
+            document.documentElement.lang = b;
+            document.title = b === 'en' ? 'My Profile Biodata' : 'Profile Biodata Saya';
+            document.getElementById('btnBahasa').textContent = b === 'en' ? 'ID' : 'EN';
+            simpan('bahasa', b);
+        }
+        document.getElementById('btnBahasa').addEventListener('click', function () {
+            setBahasa(bahasa === 'en' ? 'id' : 'en');
+        });
+        if (baca('bahasa') === 'en') setBahasa('en');
+
+        // ANIMASI: bagian muncul pelan saat di-scroll (kelas .muncul ada di style.css)
+        if ('IntersectionObserver' in window) {
+            var pengamat = new IntersectionObserver(function (daftar) {
+                daftar.forEach(function (d) { if (d.isIntersecting) { d.target.classList.add('tampil'); pengamat.unobserve(d.target); } });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('main section .container').forEach(function (el) {
+                el.classList.add('muncul'); pengamat.observe(el);
+            });
+        }
     </script>
 </body>
 </html>

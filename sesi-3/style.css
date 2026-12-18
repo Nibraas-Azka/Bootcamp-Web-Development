@@ -114,3 +114,26 @@ h1, h2, h3 { font-weight: bold; }
 .card:hover { transform: translateY(-5px); }
 .kartu-bs .card-title { color: #0b3d91; }
 #kontak { scroll-margin-top: 70px; }
+
+/* ===== Tambahan OPSIONAL: carousel, mode gelap, animasi ===== */
+#galeri { max-width: 720px; }
+#galeri .carousel-caption { background: rgba(0, 0, 0, .55); border-radius: 8px; padding: 6px 12px; bottom: 48px; left: 20%; right: 20%; }
+/* panah dan titik tetap putih di mode gelap (Bootstrap membaliknya jadi hitam) */
+#galeri .carousel-control-prev-icon, #galeri .carousel-control-next-icon { filter: none; }
+#galeri .carousel-indicators [data-bs-target] { background-color: #fff; }
+
+/* Mode gelap: Bootstrap mengurus komponennya, di sini hanya warna buatanku sendiri */
+[data-bs-theme="dark"] body { background: #0f1624; color: #e6e9ef; }
+[data-bs-theme="dark"] .header { background: linear-gradient(135deg, #14233d, #1d1830, #2a2410); }
+[data-bs-theme="dark"] .header h1 { color: #8ec5ff; }
+[data-bs-theme="dark"] .judul { color: #6cb2ff; }
+[data-bs-theme="dark"] .subjudul { color: #aab2c0; }
+[data-bs-theme="dark"] .box { background: #1b2436; }
+[data-bs-theme="dark"] .kartu-bs .card-title { color: #8ec5ff; }
+
+/* Animasi muncul saat scroll (dimatikan bila pengguna meminta gerakan dikurangi) */
+.muncul { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .6s; }
+.muncul.tampil { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+    .muncul { opacity: 1; transform: none; transition: none; }
+}

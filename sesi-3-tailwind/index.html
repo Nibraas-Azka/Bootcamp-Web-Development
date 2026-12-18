@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Biodata Saya (Tailwind)</title>
+    <!-- Tailwind lewat CDN (cara cepat untuk belajar). Untuk produksi, mentor menyarankan Tailwind CLI. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>html { scroll-behavior: smooth; scroll-padding-top: 70px; }</style>
+</head>
+<body class="bg-[#f3f6fb] text-gray-800 font-sans leading-relaxed">
+
+    <!-- MENU: di layar kecil disembunyikan (hidden), di md ke atas tampil (md:flex) -->
+    <header class="sticky top-0 z-50 bg-[#0b3d91] text-white">
+        <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between flex-wrap">
+            <a href="#header" class="text-2xl">Brand</a>
+            <button id="btnMenu" type="button" class="md:hidden border border-white/50 rounded px-3 py-1" aria-label="Buka menu" aria-expanded="false"><i class="bi bi-list text-2xl"></i></button>
+            <ul id="menuUtama" class="hidden md:flex w-full md:w-auto flex-col md:flex-row gap-1 md:gap-6 font-bold mt-2 md:mt-0">
+                <li><a class="menu-link block py-1 hover:text-[#ffd23f]" href="#header">Header</a></li>
+                <li><a class="menu-link block py-1 hover:text-[#ffd23f]" href="#biodata">Biodata</a></li>
+                <li><a class="menu-link block py-1 hover:text-[#ffd23f]" href="#portofolio">Portofolio</a></li>
+                <li><a class="menu-link block py-1 hover:text-[#ffd23f]" href="#tools">Tools</a></li>
+                <li><a class="menu-link block py-1 hover:text-[#ffd23f]" href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <!-- HEADER: grid 1 kolom di HP, 2 kolom di md ke atas -->
+    <section id="header" class="py-12 bg-gradient-to-br from-[#e0f0ff] via-[#fff1f6] to-[#fff8de]">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+            <div class="order-2 md:order-1 text-center md:text-left">
+                <h1 class="text-3xl md:text-4xl font-bold text-[#0b3d91] mb-3">Selamat Datang di Website Saya</h1>
+                <p class="mb-5">Saya Nibraas Azka, lulusan Teknik Jaringan Komputer dan Telekomunikasi yang sedang belajar web development dan terbuka untuk kesempatan kerja.</p>
+                <a href="#biodata" class="inline-block bg-[#ff6b35] hover:bg-[#e55a25] text-white font-bold rounded-full px-6 py-3">Pelajari Lebih Lanjut</a>
+                <a href="#kontak" class="inline-block border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white rounded-full px-5 py-3 ml-2"><i class="bi bi-chat-dots"></i> Hubungi Saya</a>
+            </div>
+            <div class="order-1 md:order-2">
+                <img src="images/images-profile.jpg" alt="Foto profil Nibraas Azka" class="w-full max-w-[380px] aspect-[4/5] object-cover object-[center_12%] mx-auto rounded-[20px] border-[5px] border-white shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="biodata" class="text-center mt-11 text-3xl font-bold text-[#0066d6]">About Me</h2>
+        <p class="text-center text-gray-500 mb-5">A brief introduction about myself</p>
+        <div class="max-w-6xl mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#0066d6">
+                <b class="block text-lg mb-1" style="color:#0066d6">Full Name</b>Nibraas Azka
+            </div>
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#e63946">
+                <b class="block text-lg mb-1" style="color:#e63946">Education</b>Teknik Jaringan Komputer dan Telekomunikasi
+            </div>
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#2a9d8f">
+                <b class="block text-lg mb-1" style="color:#2a9d8f">Pekerjaan</b>Fullstack Web Programming
+            </div>
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#f77f00">
+                <b class="block text-lg mb-1" style="color:#f77f00">Contact</b>nibraasazka172@gmail.com<br>0887-0667-7254
+            </div>
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#8e44ad">
+                <b class="block text-lg mb-1" style="color:#8e44ad">Hobi</b>Membaca, Coding, Desain
+            </div>
+            <div class="bg-white rounded-xl p-5 text-center shadow-md border-t-[6px] break-words hover:-translate-y-1 transition" style="border-color:#d6336c">
+                <b class="block text-lg mb-1" style="color:#d6336c">Alamat</b>Surakarta, Indonesia
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="portofolio" class="text-center mt-11 text-3xl font-bold text-[#0066d6]">Portofolio</h2>
+        <p class="text-center text-gray-500 mb-5">Tiga bidang yang sedang aku pelajari</p>
+        <div class="max-w-6xl mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <article class="bg-white rounded-xl overflow-hidden shadow-md flex flex-col text-center hover:-translate-y-1 transition">
+                <img src="images/proyek-1.svg" alt="Ilustrasi Jaringan Komputer" class="w-full h-auto">
+                <div class="p-4 flex flex-col grow">
+                    <h3 class="text-xl font-bold text-[#0b3d91]">Jaringan Komputer</h3>
+                    <div class="my-2"><span class="bg-green-600 text-white text-xs font-bold px-2 py-1 rounded">Kategori</span></div>
+                    <ul class="text-gray-500 mb-4"><li><i class="bi bi-check2-circle"></i> Topologi jaringan</li><li><i class="bi bi-check2-circle"></i> Konfigurasi router dan switch</li><li><i class="bi bi-check2-circle"></i> Troubleshooting jaringan</li></ul>
+                    <button type="button" data-judul="Jaringan Komputer" data-gambar="images/proyek-1.svg"
+                            data-deskripsi="Bidang yang dipelajari: Topologi jaringan, Konfigurasi router dan switch, Troubleshooting jaringan. Proyek akan ditambahkan di sini."
+                            class="btn-detail mt-auto self-center bg-blue-600 hover:bg-blue-700 text-white text-sm rounded-full px-5 py-1.5">Lihat Detail</button>
+                </div>
+            </article>
+            <article class="bg-white rounded-xl overflow-hidden shadow-md flex flex-col text-center hover:-translate-y-1 transition">
+                <img src="images/proyek-2.svg" alt="Ilustrasi Pemrograman Web" class="w-full h-auto">
+                <div class="p-4 flex flex-col grow">
+                    <h3 class="text-xl font-bold text-[#0b3d91]">Pemrograman Web</h3>
+                    <div class="my-2"><span class="bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded">Kategori</span></div>
+                    <ul class="text-gray-500 mb-4"><li><i class="bi bi-check2-circle"></i> HTML dan CSS</li><li><i class="bi bi-check2-circle"></i> Bootstrap dan JavaScript</li><li><i class="bi bi-check2-circle"></i> PHP, Laravel, MySQL</li></ul>
+                    <button type="button" data-judul="Pemrograman Web" data-gambar="images/proyek-2.svg"
+                            data-deskripsi="Bidang yang dipelajari: HTML dan CSS, Bootstrap dan JavaScript, PHP, Laravel, MySQL. Proyek akan ditambahkan di sini."
+                            class="btn-detail mt-auto self-center bg-blue-600 hover:bg-blue-700 text-white text-sm rounded-full px-5 py-1.5">Lihat Detail</button>
+                </div>
+            </article>
+            <article class="bg-white rounded-xl overflow-hidden shadow-md flex flex-col text-center hover:-translate-y-1 transition">
+                <img src="images/proyek-3.svg" alt="Ilustrasi Desain Grafis" class="w-full h-auto">
+                <div class="p-4 flex flex-col grow">
+                    <h3 class="text-xl font-bold text-[#0b3d91]">Desain Grafis</h3>
+                    <div class="my-2"><span class="bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded">Kategori</span></div>
+                    <ul class="text-gray-500 mb-4"><li><i class="bi bi-check2-circle"></i> Poster dan banner</li><li><i class="bi bi-check2-circle"></i> Logo dan identitas</li><li><i class="bi bi-check2-circle"></i> Editing foto</li></ul>
+                    <button type="button" data-judul="Desain Grafis" data-gambar="images/proyek-3.svg"
+                            data-deskripsi="Bidang yang dipelajari: Poster dan banner, Logo dan identitas, Editing foto. Proyek akan ditambahkan di sini."
+                            class="btn-detail mt-auto self-center bg-blue-600 hover:bg-blue-700 text-white text-sm rounded-full px-5 py-1.5">Lihat Detail</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="tools" class="text-center mt-11 text-3xl font-bold text-[#0066d6]">Tools yang Dipelajari</h2>
+        <p class="text-center text-gray-500 mb-5">Materi bootcamp yang sedang aku pelajari</p>
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-filetype-html text-4xl text-blue-600 block"></i><span class="font-bold">HTML</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-filetype-css text-4xl text-blue-600 block"></i><span class="font-bold">CSS</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-wind text-4xl text-blue-600 block"></i><span class="font-bold">Tailwind</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-filetype-js text-4xl text-blue-600 block"></i><span class="font-bold">JavaScript</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-git text-4xl text-blue-600 block"></i><span class="font-bold">Git</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-filetype-php text-4xl text-blue-600 block"></i><span class="font-bold">PHP</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-database text-4xl text-blue-600 block"></i><span class="font-bold">MySQL</span>
+            </div>
+            <div class="bg-white rounded-xl shadow-md py-4 text-center hover:-translate-y-1 transition">
+                <i class="bi bi-box text-4xl text-blue-600 block"></i><span class="font-bold">Laravel</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="kontak" class="text-center mt-11 text-3xl font-bold text-[#0066d6]">Hubungi Saya</h2>
+        <p class="text-center text-gray-500 mb-5">Terbuka untuk kesempatan kerja dan kolaborasi</p>
+        <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-5 gap-6">
+            <div class="lg:col-span-2">
+                <h3 class="text-sm font-bold uppercase text-gray-500 mb-2">Hubungi Langsung</h3>
+                <div class="bg-white rounded-lg shadow-md mb-6 overflow-hidden">
+                    <a href="https://wa.me/6288706677254" target="_blank" rel="noopener" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-100 border-b last:border-b-0 border-gray-200">
+                        <i class="bi bi-whatsapp text-3xl text-green-600"></i>
+                        <span><b class="block">WhatsApp</b>0887-0667-7254</span>
+                    </a>
+                    <a href="mailto:nibraasazka172@gmail.com" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-100 border-b last:border-b-0 border-gray-200">
+                        <i class="bi bi-envelope-fill text-3xl text-red-600"></i>
+                        <span><b class="block">Email</b>nibraasazka172@gmail.com</span>
+                    </a>
+                </div>
+                <h3 class="text-sm font-bold uppercase text-gray-500 mb-2">Profil Online</h3>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <a href="https://www.linkedin.com/in/nibraas-azka-a69524352" target="_blank" rel="noopener" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-100 border-b last:border-b-0 border-gray-200">
+                        <i class="bi bi-linkedin text-3xl text-blue-700"></i>
+                        <span><b class="block">LinkedIn</b>Nibraas Azka</span>
+                    </a>
+                    <a href="https://github.com/Nibraas-Azka" target="_blank" rel="noopener" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-100 border-b last:border-b-0 border-gray-200">
+                        <i class="bi bi-github text-3xl text-gray-800"></i>
+                        <span><b class="block">GitHub</b>github.com/Nibraas-Azka</span>
+                    </a>
+                    <a href="https://www.instagram.com/nbrazm7" target="_blank" rel="noopener" class="flex items-center gap-3 px-4 py-3 hover:bg-gray-100 border-b last:border-b-0 border-gray-200">
+                        <i class="bi bi-instagram text-3xl text-pink-600"></i>
+                        <span><b class="block">Instagram</b>@nbrazm7</span>
+                    </a>
+                </div>
+            </div>
+            <form id="formKontak" class="lg:col-span-3 bg-white rounded-lg shadow-md p-5 flex flex-col gap-4" novalidate>
+                <div>
+                    <label for="nama" class="block mb-1">Nama</label>
+                    <input id="nama" type="text" required minlength="3" class="w-full border border-gray-300 rounded px-3 py-2">
+                    <p class="galat hidden text-sm text-red-600 mt-1">Isi nama minimal 3 huruf.</p>
+                </div>
+                <div>
+                    <label for="email" class="block mb-1">Email</label>
+                    <input id="email" type="email" required class="w-full border border-gray-300 rounded px-3 py-2">
+                    <p class="galat hidden text-sm text-red-600 mt-1">Isi email yang valid, contoh: nama@gmail.com</p>
+                </div>
+                <div>
+                    <label for="pesan" class="block mb-1">Pesan</label>
+                    <textarea id="pesan" rows="4" required minlength="10" class="w-full border border-gray-300 rounded px-3 py-2"></textarea>
+                    <p class="galat hidden text-sm text-red-600 mt-1">Tulis pesan minimal 10 huruf.</p>
+                </div>
+                <button type="submit" class="self-start bg-green-600 hover:bg-green-700 text-white rounded-full px-6 py-2"><i class="bi bi-whatsapp"></i> Kirim lewat WhatsApp</button>
+            </form>
+        </div>
+    </section>
+    </main>
+
+    <footer class="mt-12 py-4 text-center bg-[#0b3d91] text-white">&copy; 2026 - Website Profile Biodata</footer>
+
+    <!-- NOTIFIKASI kecil -->
+    <div id="toast" class="hidden fixed bottom-4 right-4 bg-green-600 text-white rounded-lg px-4 py-3 shadow-lg" role="status">Membuka WhatsApp untuk mengirim pesanmu...</div>
+
+    <!-- POPUP: elemen <dialog> bawaan HTML (tanpa library), isinya diisi script -->
+    <dialog id="modalProyek" class="m-auto w-[90%] max-w-md rounded-xl p-0 backdrop:bg-black/50">
+        <div class="flex items-center justify-between border-b px-4 py-3">
+            <h2 id="judulProyek" class="text-lg font-bold"></h2>
+            <button type="button" id="tutupModal" class="text-2xl leading-none" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="p-4">
+            <img id="gambarProyek" class="w-full rounded mb-3" alt="">
+            <p id="deskripsiProyek"></p>
+        </div>
+    </dialog>
+
+    <script>
+        // Menu hamburger: tampil/sembunyikan daftar menu di HP
+        var btnMenu = document.getElementById('btnMenu'), menu = document.getElementById('menuUtama');
+        btnMenu.addEventListener('click', function () {
+            btnMenu.setAttribute('aria-expanded', menu.classList.toggle('hidden') ? 'false' : 'true');
+        });
+
+        // Menu yang bagiannya sedang dibaca berubah kuning (seperti scrollspy)
+        var links = document.querySelectorAll('.menu-link');
+        var spy = new IntersectionObserver(function (daftar) {
+            daftar.forEach(function (d) {
+                if (!d.isIntersecting) return;
+                links.forEach(function (a) { a.classList.toggle('text-[#ffd23f]', a.getAttribute('href') === '#' + d.target.id); });
+            });
+        }, { rootMargin: '0px 0px -75% 0px' });
+        document.querySelectorAll('section[id], h2[id]').forEach(function (el) { spy.observe(el); });
+        // Di dasar halaman, bagian terakhir (Kontak) tidak bisa naik ke atas, jadi dinyalakan manual
+        window.addEventListener('scroll', function () {
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+                links.forEach(function (a) { a.classList.toggle('text-[#ffd23f]', a.getAttribute('href') === '#kontak'); });
+            }
+        });
+
+        // Popup proyek: isi diambil dari atribut data-... tombol yang diklik
+        var modal = document.getElementById('modalProyek');
+        document.querySelectorAll('.btn-detail').forEach(function (b) {
+            b.addEventListener('click', function () {
+                document.getElementById('judulProyek').textContent = b.dataset.judul;
+                document.getElementById('deskripsiProyek').textContent = b.dataset.deskripsi;
+                document.getElementById('gambarProyek').src = b.dataset.gambar;
+                modal.showModal();
+            });
+        });
+        document.getElementById('tutupModal').addEventListener('click', function () { modal.close(); });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });   // klik area gelap = tutup
+
+        // Formulir: cek tiap isian, tampilkan pesan merah, kalau lolos buka WhatsApp
+        var form = document.getElementById('formKontak');
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var ok = true;
+            form.querySelectorAll('input, textarea').forEach(function (f) {
+                var salah = !f.checkValidity();
+                f.nextElementSibling.classList.toggle('hidden', !salah);
+                f.classList.toggle('border-red-500', salah);
+                if (salah) ok = false;
+            });
+            if (!ok) return;
+            var teks = 'Halo Nibraas, saya ' + form.nama.value.trim() + ' (' + form.email.value.trim() + '). ' + form.pesan.value.trim();
+            window.open('https://wa.me/6288706677254?text=' + encodeURIComponent(teks), '_blank', 'noopener');
+            var t = document.getElementById('toast'); t.classList.remove('hidden');
+            setTimeout(function () { t.classList.add('hidden'); }, 3000);
+            form.reset();
+        });
+    </script>
+</body>
+</html>
