@@ -11,7 +11,10 @@ body {
     line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;   /* judul tidak tertutup menu sticky saat link diklik */
+}
 
 /* ===== 2. MENU (flexbox: brand di kiri, link di kanan) ===== */
 .menu {
@@ -23,6 +26,7 @@ html { scroll-behavior: smooth; }
     color: white;
     position: sticky;   /* menu tetap di atas saat di-scroll */
     top: 0;
+    z-index: 100;       /* menu selalu di atas kartu */
 }
 .brand { font-size: 22px; }
 .menu-link a {
@@ -111,6 +115,7 @@ html { scroll-behavior: smooth; }
 .kartu img { width: 100%; height: auto; margin-bottom: 12px; }  /* tinggi mengikuti gambar, tidak terpotong */
 .kartu h3 { color: #0b3d91; }
 .kartu p { color: #666; }
+.kartu { transition: transform .3s; }
 .kartu:hover { transform: translateY(-5px); }   /* kartu naik sedikit saat disorot */
 
 /* ===== 7. FOOTER ===== */
@@ -129,6 +134,7 @@ html { scroll-behavior: smooth; }
 }
 /* HP: semuanya 1 kolom, foto di atas teks */
 @media (max-width: 600px) {
+    html { scroll-padding-top: 100px; }   /* menu di HP lebih tinggi */
     .menu { flex-direction: column; gap: 6px; padding: 10px; }
     .menu-link a { margin: 0 9px; }
     .header { grid-template-columns: 1fr; text-align: center; padding: 30px 16px; }
