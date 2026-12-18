@@ -1,181 +1,138 @@
-/* ===== RESET & VARIABEL ===== */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-:root {
-    --biru: #0066d6;
-    --biru-tua: #0b3d91;
-    --teks: #1f2937;
-    --abu: #f3f6fb;
-    --lebar: 1100px;
+/* ===== 1. DASAR (berlaku untuk seluruh halaman) ===== */
+* {
+    box-sizing: border-box;   /* padding dan border tidak melebarkan elemen */
+    margin: 0;
+    padding: 0;
 }
-
-html { scroll-behavior: smooth; scroll-padding-top: 70px; }
-
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    color: var(--teks);
-    background: var(--abu);
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #222;
     line-height: 1.6;
 }
-
 img { max-width: 100%; display: block; }
+html { scroll-behavior: smooth; }
 
-/* ===== NAVBAR ===== */
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: linear-gradient(90deg, var(--biru-tua), var(--biru));
-    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
-}
-.navbar-inner {
-    max-width: var(--lebar);
-    margin: 0 auto;
-    padding: 14px 20px;
+/* ===== 2. MENU (flexbox: brand di kiri, link di kanan) ===== */
+.menu {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 14px 30px;
+    background: #0b3d91;
+    color: white;
+    position: sticky;   /* menu tetap di atas saat di-scroll */
+    top: 0;
 }
-.brand { color: #fff; font-size: 1.3rem; font-weight: 700; text-decoration: none; }
-.menu { display: flex; gap: 20px; }
-.menu a { color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
-.menu a:hover { color: #ffd23f; }
+.brand { font-size: 22px; }
+.menu-link a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+.menu-link a:hover { color: #ffd23f; }
 
-/* ===== HERO (GRID 2 KOLOM) ===== */
-.hero {
-    background: linear-gradient(135deg, #e0f0ff 0%, #fff1f6 50%, #fff8de 100%);
-    padding: 50px 20px;
-}
-.hero-inner {
-    max-width: var(--lebar);
-    margin: 0 auto;
+/* ===== 3. HEADER (grid 2 kolom) ===== */
+.header {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
+    grid-template-columns: 1fr 1fr;   /* dua kolom sama lebar */
+    gap: 30px;
     align-items: center;
+    padding: 50px 30px;
+    background: linear-gradient(135deg, #e0f0ff, #fff1f6, #fff8de);
 }
-.hero-text h1 { font-size: 2.4rem; line-height: 1.2; color: var(--biru-tua); margin-bottom: 16px; }
-.hero-text p { font-size: 1.05rem; margin-bottom: 24px; }
-.btn {
+.header h1 { font-size: 36px; color: #0b3d91; margin-bottom: 14px; }
+.header p { margin-bottom: 22px; }
+.tombol {
     display: inline-block;
     padding: 12px 26px;
-    background: linear-gradient(90deg, #ff6b35, #ff9f1c);
-    color: #fff;
-    font-weight: 700;
+    background: #ff6b35;
+    color: white;
     text-decoration: none;
+    font-weight: bold;
     border-radius: 30px;
-    box-shadow: 0 4px 10px rgba(255, 107, 53, .4);
 }
-.btn:hover { filter: brightness(1.08); }
-
-/* Foto: rasio 4:5, fokus ke atas supaya wajah tidak terpotong */
-.hero-image {
+.tombol:hover { background: #e55a25; }
+.header-gambar img {
     width: 100%;
-    max-width: 420px;
-    justify-self: center;
-    aspect-ratio: 4 / 5;
-    border-radius: 24px;
-    overflow: hidden;
-    border: 6px solid #fff;
-    box-shadow: 0 10px 30px rgba(11, 61, 145, .3);
-}
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 12%;
+    max-width: 380px;
+    aspect-ratio: 4 / 5;      /* bentuk foto: tinggi 5 banding lebar 4 */
+    object-fit: cover;        /* foto dipotong rapi, tidak gepeng */
+    object-position: center 12%;   /* fokus ke wajah */
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
 }
 
-/* ===== SECTION UMUM ===== */
-.section { max-width: var(--lebar); margin: 0 auto; padding: 50px 20px; }
-.section-title { text-align: center; font-size: 2rem; color: var(--biru); }
-.section-subtitle { text-align: center; color: #6b7280; margin-bottom: 28px; }
-#portofolio .section-title { margin-bottom: 28px; }
+/* ===== 4. JUDUL BAGIAN ===== */
+.judul { text-align: center; margin-top: 45px; color: #0066d6; font-size: 30px; }
+.subjudul { text-align: center; color: #666; margin-bottom: 20px; }
 
-/* ===== BIODATA (GRID 3 x 2) ===== */
-.biodata-grid {
+/* ===== 5. BIODATA (grid 3 kolom, 6 box warna-warni) ===== */
+.biodata {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
+    padding: 0 30px;
 }
 .box {
-    background: #fff;
-    padding: 22px 16px;
+    background: white;
+    padding: 20px;
     text-align: center;
-    border-radius: 14px;
-    border-top: 6px solid var(--warna);
-    box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
     overflow-wrap: anywhere;
 }
-.box b { color: var(--warna); font-size: 1.05rem; }
-.box-1 { --warna: #0066d6; }
-.box-2 { --warna: #e63946; }
-.box-3 { --warna: #2a9d8f; }
-.box-4 { --warna: #f77f00; }
-.box-5 { --warna: #8e44ad; }
-.box-6 { --warna: #d6336c; }
+.box b { display: block; font-size: 18px; margin-bottom: 4px; }
+.box1 { border-top: 6px solid #0066d6; }  .box1 b { color: #0066d6; }
+.box2 { border-top: 6px solid #e63946; }  .box2 b { color: #e63946; }
+.box3 { border-top: 6px solid #2a9d8f; }  .box3 b { color: #2a9d8f; }
+.box4 { border-top: 6px solid #f77f00; }  .box4 b { color: #f77f00; }
+.box5 { border-top: 6px solid #8e44ad; }  .box5 b { color: #8e44ad; }
+.box6 { border-top: 6px solid #d6336c; }  .box6 b { color: #d6336c; }
 
-/* ===== PORTOFOLIO (GRID 3 KOLOM) ===== */
-.portfolio-grid {
+/* ===== 6. PORTOFOLIO (grid 3 kolom) ===== */
+.portofolio {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    padding: 20px 30px 0;
 }
-.card {
-    background: #fff;
-    border-radius: 14px;
-    overflow: hidden;
+.kartu {
+    background: white;
     text-align: center;
-    padding-bottom: 18px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
+    border-radius: 12px;
+    overflow: hidden;         /* gambar ikut melengkung di sudut kartu */
+    padding-bottom: 16px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
 }
-.thumb {
-    height: 190px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-bottom: 14px;
-}
-.thumb-img { width: 100%; height: 190px; object-fit: cover; margin-bottom: 14px; }
-.thumb-1 { background: linear-gradient(135deg, #ff6b35, #f7c59f); }
-.thumb-2 { background: linear-gradient(135deg, #0b3d91, #4cc9f0); }
-.thumb-3 { background: linear-gradient(135deg, #7b2ff7, #f107a3); }
-.card h3 { color: var(--biru-tua); }
-.card p { color: #6b7280; }
+.kartu img { width: 100%; height: auto; margin-bottom: 12px; }  /* tinggi mengikuti gambar, tidak terpotong */
+.kartu h3 { color: #0b3d91; }
+.kartu p { color: #666; }
+.kartu:hover { transform: translateY(-5px); }   /* kartu naik sedikit saat disorot */
 
-/* ===== FOOTER ===== */
+/* ===== 7. FOOTER ===== */
 .footer {
-    background: linear-gradient(90deg, var(--biru-tua), var(--biru));
-    color: #fff;
+    margin-top: 50px;
+    padding: 18px;
     text-align: center;
-    padding: 18px 20px;
+    background: #0b3d91;
+    color: white;
 }
 
-/* ===== RESPONSIVE: TABLET (<= 900px) ===== */
+/* ===== 8. RESPONSIVE: tampilan menyesuaikan ukuran layar ===== */
+/* Tablet: biodata dan portofolio jadi 2 kolom */
 @media (max-width: 900px) {
-    .hero-text h1 { font-size: 2rem; }
-    .biodata-grid,
-    .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+    .biodata, .portofolio { grid-template-columns: repeat(2, 1fr); }
 }
-
-/* ===== RESPONSIVE: MOBILE (<= 600px) ===== */
+/* HP: semuanya 1 kolom, foto di atas teks */
 @media (max-width: 600px) {
-    .navbar-inner { flex-direction: column; gap: 8px; }
-    .menu { gap: 14px; }
-    html { scroll-padding-top: 100px; }
-
-    .hero { padding: 30px 16px; }
-    .hero-inner { grid-template-columns: 1fr; gap: 28px; text-align: center; }
-    .hero-image { order: -1; max-width: 300px; }
-    .hero-text h1 { font-size: 1.6rem; }
-
-    .section { padding: 36px 16px; }
-    .biodata-grid,
-    .portfolio-grid { grid-template-columns: 1fr; }
+    .menu { flex-direction: column; gap: 6px; padding: 10px; }
+    .menu-link a { margin: 0 9px; }
+    .header { grid-template-columns: 1fr; text-align: center; padding: 30px 16px; }
+    .header-gambar { order: -1; }          /* foto pindah ke atas */
+    .header h1 { font-size: 26px; }
+    .biodata, .portofolio { grid-template-columns: 1fr; padding-left: 16px; padding-right: 16px; }
 }
