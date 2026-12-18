@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nibraas Azka | Web Developer Portfolio</title>
+
+    <!-- Font Poppins, Bootstrap, Bootstrap Icons, lalu CSS milikku paling akhir -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== 1. NAVBAR ===== -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-utama">
+            <div class="container">
+                <a class="navbar-brand" href="#home">Nibraas Azka</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama" aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuUtama">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#proyek">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#perjalanan">Journey</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#kontak">Contact</a></li>
+                    </ul>
+                    <a href="#kontak" class="btn btn-utama btn-sm px-3">Hubungi Saya</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== 2. HERO: teks kiri, foto bulat kanan (di HP foto naik ke atas lewat class order) ===== -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="row align-items-center gy-4 gx-lg-5">
+                    <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+                        <p class="sapaan">Halo, saya</p>
+                        <h1 class="nama-hero">Nibraas Azka</h1>
+                        <p class="peran-hero">Calon Web Developer</p>
+                        <p class="teks-hero">Lulusan Teknik Jaringan Komputer dan Telekomunikasi yang sedang belajar Fullstack Web Programming. Terbuka untuk kesempatan kerja dan kolaborasi.</p>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+                            <a href="#proyek" class="btn btn-utama btn-lg px-4">Lihat Proyek</a>
+                            <a href="https://github.com/Nibraas-Azka" target="_blank" rel="noopener" class="btn btn-garis btn-lg px-4"><i class="bi bi-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2 d-flex justify-content-center">
+                        <div class="foto-wrap">
+                            <img src="images/images-profile.webp" alt="Foto profil Nibraas Azka" width="700" height="700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 3. ABOUT ME: 6 item info ===== -->
+        <section id="about" class="bagian">
+            <div class="container">
+                <h2 class="judul-bagian">About Me</h2>
+                <p class="sub-bagian">Saya lulusan SMK jurusan Teknik Jaringan Komputer dan Telekomunikasi. Pernah magang sebagai IT Support, lalu bekerja sebagai Operational Runner. Sekarang saya belajar web development untuk membangun website dan aplikasi yang berguna.</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gy-4 gx-lg-5 mt-1">
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-person-fill"></i></span><div><h3>Full Name</h3><p>Nibraas Azka Nurhidayat</p></div></div></div>
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-mortarboard-fill"></i></span><div><h3>Education</h3><p>SMK Negeri 9 Surakarta, Teknik Jaringan Komputer dan Telekomunikasi</p></div></div></div>
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-code-slash"></i></span><div><h3>Fokus Belajar</h3><p>Fullstack Web Programming</p></div></div></div>
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-briefcase-fill"></i></span><div><h3>Status</h3><p>Terbuka untuk kesempatan kerja dan kolaborasi</p></div></div></div>
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-heart-fill"></i></span><div><h3>Hobi</h3><p>Membaca, Coding, Desain</p></div></div></div>
+                    <div class="col"><div class="info"><span class="ikon"><i class="bi bi-geo-alt-fill"></i></span><div><h3>Alamat</h3><p>Surakarta, Indonesia</p></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 4. SKILLS ===== -->
+        <section id="skills" class="bagian bagian-abu">
+            <div class="container">
+                <h2 class="judul-bagian">Skills &amp; Tools</h2>
+                <p class="sub-bagian">Materi bootcamp yang sedang saya pelajari, ditambah dasar jaringan dari sekolah dan pengalaman kerja.</p>
+                <div class="row row-cols-2 row-cols-md-4 g-3">
+                    <div class="col"><div class="skill"><i class="bi bi-filetype-html"></i>HTML</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-filetype-css"></i>CSS</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-bootstrap"></i>Bootstrap</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-filetype-js"></i>JavaScript</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-git"></i>Git</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-filetype-php"></i>PHP</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-database"></i>MySQL</div></div>
+                    <div class="col"><div class="skill"><i class="bi bi-box"></i>Laravel</div></div>
+                </div>
+                <p class="jaringan"><b>Jaringan:</b> MikroTik, Cisco, VLAN, DHCP, Static Routing</p>
+            </div>
+        </section>
+
+        <!-- ===== 5. MY PROJECTS: tab filter + kartu + modal ===== -->
+        <section id="proyek" class="bagian">
+            <div class="container">
+                <h2 class="judul-bagian">My Projects</h2>
+                <p class="sub-bagian">Tugas bootcamp saya, dari tabel HTML sampai Bootstrap dan Tailwind. Gambarnya adalah screenshot halaman aslinya dan semua kodenya ada di GitHub.</p>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="filterProyek" role="group" aria-label="Filter proyek">
+                    <button type="button" class="btn btn-filter active" data-filter="semua" aria-pressed="true">Semua</button>
+                    <button type="button" class="btn btn-filter" data-filter="htmlcss" aria-pressed="false">HTML &amp; CSS</button>
+                    <button type="button" class="btn btn-filter" data-filter="bootstrap" aria-pressed="false">Bootstrap</button>
+                    <button type="button" class="btn btn-filter" data-filter="tailwind" aria-pressed="false">Tailwind</button>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4" id="daftarProyek">
+                    <div class="col" data-kategori="htmlcss">
+                        <article class="kartu-proyek">
+                            <div class="gambar-proyek"><img src="images/proyek-1.webp" alt="Tampilan tugas 1, profil dengan tabel HTML" width="800" height="500" loading="lazy"></div>
+                            <div class="isi-proyek">
+                                <span class="kategori">HTML</span>
+                                <h3>Profil dengan Tabel HTML</h3>
+                                <p class="potong-2">Halaman profil pertama saya. Tata letaknya memakai tabel, lengkap dengan link dan gambar.</p>
+                                <button type="button" class="btn btn-utama btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Profil dengan Tabel HTML" data-gambar="images/proyek-1.webp" data-alt="Tampilan tugas 1, profil dengan tabel HTML"
+                                    data-deskripsi="Halaman profil pertama saya. Tata letaknya memakai tabel, lengkap dengan link dan gambar. Dari sini saya belajar struktur dasar HTML."
+                                    data-teknologi="HTML,Tabel,Link,Gambar" data-kode="https://github.com/Nibraas-Azka/Bootcamp-Web-Development/tree/main/sesi-1">Lihat Detail</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col" data-kategori="htmlcss">
+                        <article class="kartu-proyek">
+                            <div class="gambar-proyek"><img src="images/proyek-2.webp" alt="Tampilan tugas 2, profil dengan CSS" width="800" height="500" loading="lazy"></div>
+                            <div class="isi-proyek">
+                                <span class="kategori">HTML &amp; CSS</span>
+                                <h3>Profil dengan CSS Grid dan Flexbox</h3>
+                                <p class="potong-2">Halaman yang sama, tetapi tabelnya diganti div dengan Flexbox dan Grid, serta responsif.</p>
+                                <button type="button" class="btn btn-utama btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Profil dengan CSS Grid dan Flexbox" data-gambar="images/proyek-2.webp" data-alt="Tampilan tugas 2, profil dengan CSS"
+                                    data-deskripsi="Halaman yang sama, tetapi tabelnya diganti div dengan Flexbox dan Grid. Sudah responsif memakai media query dan punya menu hamburger."
+                                    data-teknologi="HTML,CSS,Flexbox,Grid,Media Query,JavaScript dasar" data-kode="https://github.com/Nibraas-Azka/Bootcamp-Web-Development/tree/main/sesi-2">Lihat Detail</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col" data-kategori="bootstrap">
+                        <article class="kartu-proyek">
+                            <div class="gambar-proyek"><img src="images/proyek-3.webp" alt="Tampilan tugas 3, profil dengan Bootstrap" width="800" height="500" loading="lazy"></div>
+                            <div class="isi-proyek">
+                                <span class="kategori">Bootstrap</span>
+                                <h3>Profil dengan Bootstrap 5</h3>
+                                <p class="potong-2">Versi Bootstrap 5 dengan navbar, grid, card, modal, carousel, dan validasi formulir.</p>
+                                <button type="button" class="btn btn-utama btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Profil dengan Bootstrap 5" data-gambar="images/proyek-3.webp" data-alt="Tampilan tugas 3, profil dengan Bootstrap"
+                                    data-deskripsi="Versi Bootstrap 5 dengan navbar, sistem grid, card, modal, carousel, dan validasi formulir. Banyak bagian yang dulu ditulis manual kini cukup memakai class."
+                                    data-teknologi="Bootstrap 5,Navbar,Grid,Modal,Carousel,Validasi form" data-kode="https://github.com/Nibraas-Azka/Bootcamp-Web-Development/tree/main/sesi-3">Lihat Detail</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col" data-kategori="tailwind">
+                        <article class="kartu-proyek">
+                            <div class="gambar-proyek"><img src="images/proyek-4.webp" alt="Tampilan tugas Tailwind, profil bertema gelap" width="800" height="500" loading="lazy"></div>
+                            <div class="isi-proyek">
+                                <span class="kategori">Tailwind</span>
+                                <h3>Profil dengan Tailwind CSS</h3>
+                                <p class="potong-2">Profil yang sama dibuat dengan Tailwind CSS v4: tema gelap dan header grid bento.</p>
+                                <button type="button" class="btn btn-utama btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalProyek"
+                                    data-judul="Profil dengan Tailwind CSS" data-gambar="images/proyek-4.webp" data-alt="Tampilan tugas Tailwind, profil bertema gelap"
+                                    data-deskripsi="Profil yang sama dibuat dengan Tailwind CSS v4: tema gelap, header grid bento, dan popup memakai elemen dialog bawaan HTML. Semua gaya memakai utility class langsung di HTML."
+                                    data-teknologi="Tailwind v4,Grid,Utility class,Responsive" data-kode="https://github.com/Nibraas-Azka/Bootcamp-Web-Development/tree/main/sesi-3-tailwind">Lihat Detail</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 6. JOURNEY: CAROUSEL ===== -->
+        <section id="perjalanan" class="bagian bagian-abu">
+            <div class="container">
+                <h2 class="judul-bagian">My Journey</h2>
+                <p class="sub-bagian">Geser untuk melihat perjalanan belajar dan pengalaman kerja saya.</p>
+                <div class="row justify-content-center">
+                    <div class="col-lg-9">
+                        <div id="carouselPerjalanan" class="carousel slide" data-bs-ride="false" aria-label="Perjalanan belajar dan kerja">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselPerjalanan" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselPerjalanan" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselPerjalanan" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#carouselPerjalanan" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active"><div class="slide-perjalanan"><span class="kategori">Sekarang</span><h3>Bootcamp Fullstack Web Programming Batch 11</h3><p class="instansi">Eduwork</p><p>HTML, Git, CSS, Bootstrap, JavaScript, MySQL, PHP, dan Laravel, sambil membangun portofolio dan website e-commerce sederhana.</p></div></div>
+                                <div class="carousel-item"><div class="slide-perjalanan"><span class="kategori">Jun - Nov 2026</span><h3>Staff Operational Runner</h3><p class="instansi">MIGOZ GROUP, Surakarta</p><p>Mengurus operasional harian dan membuat website maintenance serta aplikasi laporan operasional yang berjalan offline.</p></div></div>
+                                <div class="carousel-item"><div class="slide-perjalanan"><span class="kategori">Jan - Apr 2026</span><h3>IT Support (magang)</h3><p class="instansi">PT KAI Daop 6 Yogyakarta</p><p>Membantu dukungan teknis komputer dan jaringan di lingkungan kerja.</p></div></div>
+                                <div class="carousel-item"><div class="slide-perjalanan"><span class="kategori">Sejak Juli 2023</span><h3>SMK Negeri 9 Surakarta</h3><p class="instansi">Teknik Jaringan Komputer dan Telekomunikasi</p><p>Belajar dasar jaringan dan memegang sertifikasi BNSP Junior Technical Support.</p></div></div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselPerjalanan" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Sebelumnya</span></button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselPerjalanan" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Berikutnya</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 7. CONTACT ===== -->
+        <section id="kontak" class="bagian">
+            <div class="container">
+                <h2 class="judul-bagian">Contact Me</h2>
+                <p class="sub-bagian">Terbuka untuk kesempatan kerja dan kolaborasi. Pilih jalur yang paling nyaman.</p>
+                <div class="row gy-4">
+                    <div class="col-lg-5">
+                        <ul class="list-group kontak-list">
+                            <li class="list-group-item"><a href="mailto:nibraasazka172@gmail.com"><i class="bi bi-envelope-fill"></i><span><b>Email</b>nibraasazka172@gmail.com</span></a></li>
+                            <li class="list-group-item"><a href="https://linkedin.com/in/nibraas-azka-a69524352" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span><b>LinkedIn</b>Nibraas Azka</span></a></li>
+                            <li class="list-group-item"><a href="https://github.com/Nibraas-Azka" target="_blank" rel="noopener"><i class="bi bi-github"></i><span><b>GitHub</b>github.com/Nibraas-Azka</span></a></li>
+                            <li class="list-group-item"><a href="https://instagram.com/nbrazm7" target="_blank" rel="noopener"><i class="bi bi-instagram"></i><span><b>Instagram</b>@nbrazm7</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-7">
+                        <form id="formKontak" class="kartu-form needs-validation" novalidate>
+                            <div class="mb-3"><label for="nama" class="form-label">Nama</label><input type="text" class="form-control" id="nama" required minlength="3"><div class="invalid-feedback">Isi nama minimal 3 huruf.</div></div>
+                            <div class="mb-3"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" required><div class="invalid-feedback">Isi email dengan format yang benar.</div></div>
+                            <div class="mb-3"><label for="pesan" class="form-label">Pesan</label><textarea class="form-control" id="pesan" rows="4" required minlength="10"></textarea><div class="invalid-feedback">Pesan minimal 10 karakter.</div></div>
+                            <button type="submit" class="btn btn-utama"><i class="bi bi-whatsapp"></i> Kirim lewat WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="kaki">
+        <div class="container d-flex flex-wrap justify-content-between gap-2">
+            <span>&copy; <span id="tahun">2026</span> Nibraas Azka</span>
+            <span>Dibuat dengan HTML, CSS, Bootstrap, dan JavaScript</span>
+        </div>
+    </footer>
+
+    <!-- MODAL detail proyek (satu modal dipakai bersama, isinya diisi lewat JavaScript) -->
+    <div class="modal fade" id="modalProyek" tabindex="-1" aria-labelledby="judulProyek" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="judulProyek">Detail proyek</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="gambarProyek" src="" alt="" class="img-fluid rounded mb-3 w-100">
+                    <p id="deskripsiProyek"></p>
+                    <div id="teknologiProyek" class="d-flex flex-wrap gap-2"></div>
+                </div>
+                <div class="modal-footer">
+                    <a id="kodeProyek" href="#" target="_blank" rel="noopener" class="btn btn-utama"><i class="bi bi-github"></i> Lihat kode di GitHub</a>
+                    <button type="button" class="btn btn-garis" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="toastKirim" class="toast text-bg-success" role="status" aria-live="polite" aria-atomic="true">
+            <div class="d-flex"><div class="toast-body">WhatsApp dibuka. Tinggal tekan kirim di sana.</div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
