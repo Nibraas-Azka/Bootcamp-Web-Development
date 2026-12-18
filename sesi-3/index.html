@@ -361,6 +361,21 @@
             document.getElementById('gambarProyek').src = tombol.getAttribute('data-gambar');
         });
 
+        // HP: menu hamburger menutup dulu setelah link diklik, baru halaman menggulir
+        // (kalau menggulir saat menu masih terbuka, tinggi menu berubah dan posisinya meleset)
+        var menuUtama = document.getElementById('menuUtama');
+        document.querySelectorAll('#menuUtama .nav-link').forEach(function (a) {
+            a.addEventListener('click', function (e) {
+                if (!menuUtama.classList.contains('show')) return;   // desktop: biarkan link bekerja biasa
+                e.preventDefault();
+                var tujuan = document.querySelector(a.getAttribute('href'));
+                menuUtama.addEventListener('hidden.bs.collapse', function () {
+                    tujuan.scrollIntoView();
+                }, { once: true });
+                bootstrap.Collapse.getOrCreateInstance(menuUtama).hide();
+            });
+        });
+
         // Formulir: cek validasi Bootstrap, kalau lolos buka WhatsApp dengan isi pesan
         var form = document.getElementById('formKontak');
         form.addEventListener('submit', function (e) {

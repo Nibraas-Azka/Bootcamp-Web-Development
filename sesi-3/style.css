@@ -117,7 +117,9 @@ h1, h2, h3 { font-weight: bold; }
 
 /* ===== Tambahan OPSIONAL: carousel, mode gelap, animasi ===== */
 #galeri { max-width: 720px; }
-#galeri .carousel-caption { background: rgba(0, 0, 0, .55); border-radius: 8px; padding: 6px 12px; bottom: 48px; left: 20%; right: 20%; }
+/* keterangan di strip biru di bawah gambar (tidak menutupi gambar); titik indikator ikut di strip */
+#galeri .carousel-caption { position: static; background: #0b3d91; color: #fff; border-radius: 0; padding: 10px 12px 36px; }
+#galeri .carousel-control-prev, #galeri .carousel-control-next { bottom: 76px; }   /* panah hanya di area gambar */
 /* panah dan titik tetap putih di mode gelap (Bootstrap membaliknya jadi hitam) */
 #galeri .carousel-control-prev-icon, #galeri .carousel-control-next-icon { filter: none; }
 #galeri .carousel-indicators [data-bs-target] { background-color: #fff; }
